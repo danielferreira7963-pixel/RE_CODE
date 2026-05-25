@@ -4,7 +4,7 @@ Este repositorio contiene el código fuente y los archivos de configuración del
 
 ## 🚀 Enlace al Proyecto en itch.io
 La versión ejecutable y jugable del proyecto se encuentra disponible para su descarga en la plataforma *itch.io* a través del siguiente enlace:
-👉 **[Enlace a la página de itch.io]([https://3zgames.itch.io/recode])** *(Nota: Reemplaza este enlace por el tuyo real)*
+👉 **[https://3zgames.itch.io/recode]** *(Nota: Reemplaza este enlace por el tuyo real)*
 
 ---
 
